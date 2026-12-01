@@ -1,0 +1,65 @@
+{
+  "pod_version": "4.0",
+  "instrument": "FR40_EUR",
+  "granularity": "M1",
+  "chunk_start": "2026-12-01",
+  "chunk_end": "2026-12-31",
+  "parquet_file": "OANDA_FR40EUR_France-40_1_2026-12-01_to_2026-12-31.parquet",
+  "data_file": "OANDA_FR40EUR_France-40_1_2026-12-01_to_2026-12-31.parquet",
+  "row_count": 522,
+  "first_candle": {
+    "time": 1796108400,
+    "Time": "2026-12-01T07:00:00.000000000Z",
+    "open": 8196.6,
+    "high": 8196.6,
+    "low": 8194.4,
+    "close": 8194.6,
+    "volume": 7
+  },
+  "last_candle": {
+    "time": 1796139660,
+    "Time": "2026-12-01T15:41:00.000000000Z",
+    "open": 8192.4,
+    "high": 8192.6,
+    "low": 8189.6,
+    "close": 8190.6,
+    "volume": 166
+  },
+  "csv_file": "OANDA_FR40EUR_France-40_1_2026-12-01_to_2026-12-31.parquet",
+  "csv_row_count": 522,
+  "csv_first_candle": {
+    "time": 1796108400,
+    "Time": "2026-12-01T07:00:00.000000000Z",
+    "open": 8196.6,
+    "high": 8196.6,
+    "low": 8194.4,
+    "close": 8194.6,
+    "volume": 7
+  },
+  "csv_last_candle": {
+    "time": 1796139660,
+    "Time": "2026-12-01T15:41:00.000000000Z",
+    "open": 8192.4,
+    "high": 8192.6,
+    "low": 8189.6,
+    "close": 8190.6,
+    "volume": 166
+  },
+  "status": "VERIFIED_PARTIAL",
+  "verified_at": "2026-12-01T15:43:01.000000000Z",
+  "generated_at": "2026-12-01T15:43:01.000000000Z",
+  "download_request": {
+    "total_api_blocks_in_run": 1,
+    "chunk_api_blocks": 1,
+    "chunk_permanent_errors": 0,
+    "permanent_error_details": [],
+    "all_block_outcomes": [
+      {
+        "from": "2026-12-01T00:00:00Z",
+        "to": "2026-12-01T15:42:00Z",
+        "code": 200,
+        "msg": "OK"
+      }
+    ]
+  }
+}
